@@ -1,0 +1,20 @@
+.scroll-btn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:linear-gradient(135deg,#0ea5e9,#2563eb);
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    z-index:9999;
+    box-shadow:0 10px 25px rgba(37,99,235,.35);
+    transition:.3s;
+}
+
+.scroll-btn:hover{
+    transform:translateY(-5px) scale(1.08);
+}

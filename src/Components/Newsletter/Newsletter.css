@@ -1,0 +1,47 @@
+.newsletter{
+    padding:100px 8%;
+    background:linear-gradient(135deg,#00b4d8,#0077b6);
+    text-align:center;
+    color:white;
+}
+
+.newsletter h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.newsletter p{
+    max-width:700px;
+    margin:0 auto 40px;
+    font-size:18px;
+}
+
+.newsletter-box{
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    background:white;
+    border-radius:60px;
+    overflow:hidden;
+}
+
+.newsletter-box input{
+    flex:1;
+    padding:18px;
+    border:none;
+    outline:none;
+    font-size:17px;
+}
+
+.newsletter-box button{
+    width:180px;
+    border:none;
+    background:#111827;
+    color:white;
+    cursor:pointer;
+    font-size:17px;
+}
+
+.newsletter-box button:hover{
+    background:black;
+}

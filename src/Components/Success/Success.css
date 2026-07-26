@@ -1,0 +1,65 @@
+.success{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#e0f7fa,#ffffff);
+padding:20px;
+}
+
+.success-card{
+background:#fff;
+padding:50px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+max-width:500px;
+width:100%;
+animation:pop .5s ease;
+}
+
+.success-icon{
+font-size:90px;
+color:#22c55e;
+margin-bottom:20px;
+}
+
+.success h1{
+font-size:38px;
+margin-bottom:15px;
+color:#111827;
+}
+
+.success p{
+color:#6b7280;
+font-size:18px;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.success button{
+padding:14px 35px;
+border:none;
+border-radius:40px;
+background:#0ea5e9;
+color:#fff;
+font-size:17px;
+cursor:pointer;
+transition:.3s;
+}
+
+.success button:hover{
+transform:translateY(-4px);
+background:#0284c7;
+}
+
+@keyframes pop{
+from{
+transform:scale(.8);
+opacity:0;
+}
+to{
+transform:scale(1);
+opacity:1;
+}
+}

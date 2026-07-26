@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:"Inter",sans-serif;
+  background:#ffffff;
+  color:#0f172a;
+  overflow-x:hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+  font-family:"Poppins",sans-serif;
+}
+
+a{
+  text-decoration:none;
+}
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+button{
+  cursor:pointer;
+  transition:.3s ease;
+}
+
+button:hover{
+  transform:translateY(-3px);
+}
+
+::selection{
+  background:#0ea5e9;
+  color:#fff;
+}
+
+::-webkit-scrollbar{
+  width:10px;
+}
+
+::-webkit-scrollbar-track{
+  background:#f1f5f9;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#0ea5e9;
+  border-radius:20px;
+}
+body.dark{
+    background:#0f172a;
+}
+
+body.dark .about,
+body.dark .packages,
+body.dark .destinations,
+body.dark .gallery,
+body.dark .contact,
+body.dark .booking,
+body.dark .footer{
+    background:#0f172a !important;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4{
+    color:#fff !important;
+}
+
+body.dark p,
+body.dark span{
+    color:#cbd5e1 !important;
+}
+
+body.dark .destination-card,
+body.dark .package-card,
+body.dark .testimonial-card,
+body.dark .contact-form,
+body.dark .booking-form{
+    background:#1e293b !important;
+    color:white;
+}
+
+body.dark input,
+body.dark textarea,
+body.dark select{
+    background:#334155;
+    color:white;
+    border:1px solid #475569;
+}
+
+body.dark input::placeholder,
+body.dark textarea::placeholder{
+    color:#cbd5e1;
+}
